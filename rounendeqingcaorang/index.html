@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>柔嫩的青草_春日青草养护_嫩绿草坪坡地草香</title>
+<meta name="description" content="柔嫩的青草主题品牌站，介绍春季青草的生长节奏、草种选择、坡地草坪养护与手作青草体验工坊，带你读懂一片草地的清香与质感。">
+<meta name="keywords" content="柔嫩的青草,青草养护,草坪种植,草香体验,坡地草坪">
+<meta property="og:title" content="柔嫩的青草_春日青草养护_嫩绿草坪坡地草香">
+<meta property="og:description" content="读懂一片柔嫩的青草：从草种选择、春季返青、坡地草坪养护到手作草香体验。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://qingcao.example.com/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --green-900:#123b2a;
+    --green-700:#1f6b4a;
+    --green-500:#3c9a68;
+    --green-300:#8fd0a6;
+    --green-100:#e2f3e8;
+    --lime-400:#b6dd5c;
+    --sky:#dff0f6;
+    --ink:#1b2620;
+    --ink-2:#41544a;
+    --ink-3:#6c8078;
+    --line:#d6e4db;
+    --card:#ffffff;
+    --bg:#f4faf5;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(18,59,42,.09);
+    --shadow-lg:0 18px 46px rgba(18,59,42,.16);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--green-700);text-decoration:none;}
+  a:hover,a:focus-visible{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--lime-400);outline-offset:2px;border-radius:6px;}
+  ::selection{background:var(--green-300);color:var(--green-900);}
+  .wrap{width:min(1160px,92vw);margin-inline:auto;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;
+    padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+    background:var(--green-700);color:#fff;font-weight:700;font-size:.95rem;
+    cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+  }
+  .btn:hover{background:var(--green-900);transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none;}
+  .btn.ghost{background:transparent;color:var(--green-700);border-color:var(--green-300);}
+  .btn.ghost:hover{background:var(--green-100);color:var(--green-900);}
+  .btn:active{transform:translateY(0) scale(.98);}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--green-700);background:var(--green-100);
+    padding:.28rem .8rem;border-radius:999px;font-weight:700;margin-bottom:.9rem;
+  }
+  h1,h2,h3{line-height:1.3;color:var(--green-900);font-weight:800;letter-spacing:.01em;}
+  h2{font-size:clamp(1.5rem,3.2vw,2.15rem);margin:0 0 .8rem;}
+  h3{font-size:1.12rem;margin:0 0 .5rem;}
+  p{margin:0 0 1rem;color:var(--ink-2);}
+
+  /* 顶栏 */
+  .topbar{
+    background:linear-gradient(90deg,var(--green-900),var(--green-700));
+    color:#dff3e6;font-size:.82rem;padding:.4rem 0;
+  }
+  .topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+  .topbar span{opacity:.92;}
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;font-size:1.22rem;font-weight:900;
+    color:var(--green-900);letter-spacing:.02em;
+  }
+  .logo i{
+    width:34px;height:34px;border-radius:50% 50% 50% 6px;flex:0 0 auto;
+    background:radial-gradient(circle at 30% 30%,var(--lime-400),var(--green-500) 70%,var(--green-700));
+    box-shadow:inset 0 0 0 2px rgba(255,255,255,.55);
+    display:inline-block;
+  }
+  .nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0;}
+  .nav-links a{
+    padding:.5rem .8rem;border-radius:999px;color:var(--ink-2);font-weight:600;font-size:.94rem;
+    transition:background .2s ease,color .2s ease;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--green-100);color:var(--green-900);text-decoration:none;}
+  .nav-toggle{
+    display:none;background:var(--green-100);border:1px solid var(--green-300);
+    width:44px;height:44px;border-radius:12px;cursor:pointer;align-items:center;justify-content:center;
+  }
+  .nav-toggle span{display:block;width:20px;height:2px;background:var(--green-900);position:relative;}
+  .nav-toggle span::before,.nav-toggle span::after{
+    content:"";position:absolute;left:0;width:20px;height:2px;background:var(--green-900);transition:transform .2s ease,top .2s ease;
+  }
+  .nav-toggle span::before{top:-6px;}
+  .nav-toggle span::after{top:6px;}
+  .nav-toggle[aria-expanded="true"] span{background:transparent;}
+  .nav-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg);}
+  .nav-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg);}
+
+  /* Hero */
+  .hero{position:relative;padding:3.4rem 0 3rem;overflow:hidden;}
+  .hero::before{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      radial-gradient(900px 420px at 88% 8%,rgba(182,221,92,.28),transparent 70%),
+      radial-gradient(700px 420px at 6% 92%,rgba(143,208,166,.28),transparent 70%),
+      var(--bg);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+  .hero h1{font-size:clamp(2rem,4.6vw,3.05rem);margin:.2rem 0 1rem;}
+  .hero h1 em{font-style:normal;color:var(--green-500);}
+  .hero p.lead{font-size:1.06rem;max-width:38rem;}
+  .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .hero-figure{
+    position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow-lg);
+    border:6px solid #fff;transform:rotate(-1deg);
+  }
+  .hero-figure img{aspect-ratio:4/3.3;object-fit:cover;width:100%;}
+  .hero-badge{
+    position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+    border-radius:14px;padding:.6rem .9rem;font-size:.82rem;font-weight:700;color:var(--green-900);
+    box-shadow:var(--shadow);
+  }
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem;}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;}
+  .stat b{display:block;font-size:1.5rem;color:var(--green-700);line-height:1.2;}
+  .stat span{font-size:.82rem;color:var(--ink-3);}
+
+  /* 通用 section */
+  section{padding:3.2rem 0;}
+  section.alt{background:#fff;border-block:1px solid var(--line);}
+  .sec-head{max-width:52rem;margin-bottom:1.8rem;}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--green-300);}
+  .card .thumb{aspect-ratio:16/10;overflow:hidden;}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+  .card:hover .thumb img{transform:scale(1.06);}
+  .card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+  .card .meta{font-size:.78rem;color:var(--ink-3);display:flex;gap:.6rem;flex-wrap:wrap;}
+  .tag{
+    display:inline-block;font-size:.74rem;font-weight:700;color:var(--green-700);
+    background:var(--green-100);border-radius:999px;padding:.14rem .62rem;
+  }
+  .card .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;padding-top:.7rem;}
+  .chip{
+    font:inherit;font-size:.82rem;cursor:pointer;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.32rem .8rem;display:inline-flex;align-items:center;gap:.35rem;
+    transition:background .2s ease,color .2s ease,border-color .2s ease,transform .15s ease;
+  }
+  .chip:hover{border-color:var(--green-300);background:var(--green-100);transform:translateY(-1px);}
+  .chip.on{background:var(--green-700);color:#fff;border-color:var(--green-700);}
+  .chip.liked{background:#ffe9ef;border-color:#f3a2b9;color:#a62a4e;}
+
+  /* 筛选 */
+  .filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center;}
+  .searchbox{
+    display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.6rem;
+  }
+  .searchbox input{
+    font:inherit;flex:1 1 16rem;padding:.75rem 1rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+  }
+  .searchbox input:focus{outline:none;border-color:var(--green-500);box-shadow:0 0 0 4px rgba(60,154,104,.15);}
+  .result-note{font-size:.85rem;color:var(--ink-3);margin:.8rem 0 0;}
+
+  /* 图文分栏 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+  .split.reverse .txt{order:2;}
+  .split figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+  .split figure img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s ease;}
+  .split figure:hover img{transform:scale(1.05);}
+  .list-check{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;}
+  .list-check li{padding-left:1.7rem;position:relative;color:var(--ink-2);}
+  .list-check li::before{
+    content:"";position:absolute;left:0;top:.55rem;width:.75rem;height:.75rem;border-radius:50% 50% 50% 3px;
+    background:linear-gradient(140deg,var(--lime-400),var(--green-500));
+  }
+
+  /* FAQ */
+  .faq{display:grid;gap:.75rem;max-width:56rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;font:inherit;font-weight:700;color:var(--green-900);
+    background:none;border:0;padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:var(--green-100);}
+  .faq-q .plus{flex:0 0 auto;font-size:1.15rem;color:var(--green-500);transition:transform .25s ease;}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg);}
+  .faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);}
+  .faq-item.open .faq-a{display:block;}
+
+  /* 表单/提示 */
+  .feedback{
+    background:linear-gradient(135deg,var(--green-900),var(--green-700));color:#e8f7ee;
+    border-radius:24px;padding:2rem;display:grid;gap:1rem;grid-template-columns:1.1fr .9fr;
+    align-items:center;box-shadow:var(--shadow-lg);
+  }
+  .feedback h2{color:#fff;}
+  .feedback p{color:#cdeadb;}
+  .feedback form{display:grid;gap:.7rem;}
+  .feedback input,.feedback select{
+    font:inherit;padding:.72rem .95rem;border-radius:12px;border:1px solid rgba(255,255,255,.3);
+    background:rgba(255,255,255,.12);color:#fff;
+  }
+  .feedback input::placeholder{color:rgba(255,255,255,.65);}
+  .feedback input:focus,.feedback select:focus{outline:none;border-color:var(--lime-400);background:rgba(255,255,255,.2);}
+  .feedback .btn{background:var(--lime-400);color:var(--green-900);}
+  .feedback .btn:hover{background:#c9ee74;}
+
+  /* 页脚 */
+  footer.site{background:#0f3325;color:#c6e2d2;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+  footer.site a{color:#defff0;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9fc4b0;
+  }
+
+  /* Toast / 弹窗 / 回到顶部 */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+    background:var(--green-900);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+    transition:opacity .25s ease,transform .25s ease;z-index:80;max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal{
+    position:fixed;inset:0;background:rgba(12,40,28,.55);display:none;
+    align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+  }
+  .modal.show{display:flex;}
+  .modal-box{
+    background:#fff;border-radius:20px;padding:1.6rem;max-width:520px;width:100%;
+    box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+  }
+  .modal-box h3{margin-top:0;}
+  .close-x{
+    float:right;background:var(--green-100);border:0;width:34px;height:34px;border-radius:50%;
+    cursor:pointer;font-size:1.1rem;color:var(--green-900);
+  }
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:48px;height:48px;border-radius:50%;
+    border:0;background:var(--green-700);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:70;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);background:var(--green-900);}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{gap:1.6rem;}
+    .stats{grid-template-columns:repeat(3,1fr);}
+    .feedback{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:flex;}
+    .nav-links{
+      position:absolute;left:0;right:0;top:100%;
+      flex-direction:column;align-items:stretch;gap:.2rem;
+      background:#fff;border-bottom:1px solid var(--line);
+      padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+      display:none;
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{display:block;padding:.7rem .9rem;}
+    .hero{padding:2.2rem 0 2.4rem;}
+    .hero-grid,.grid-3,.grid-2,.split,.foot-grid{grid-template-columns:1fr;}
+    .split.reverse .txt{order:0;}
+    .stats{grid-template-columns:1fr 1fr;}
+    section{padding:2.2rem 0;}
+    .topbar .wrap{justify-content:center;text-align:center;}
+    .feedback{padding:1.4rem;}
+  }
+  @media (max-width:420px){
+    .stats{grid-template-columns:1fr;}
+    .hero-cta .btn{width:100%;justify-content:center;}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://qingcao.example.com/#website",
+      "url":"https://qingcao.example.com/",
+      "name":"柔嫩的青草",
+      "inLanguage":"zh-CN",
+      "description":"柔嫩的青草主题品牌站，介绍春季青草的生长节奏、草种选择、坡地草坪养护与手作青草体验工坊。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://qingcao.example.com/#org",
+      "name":"柔嫩的青草",
+      "url":"https://qingcao.example.com/",
+      "areaServed":"中国",
+      "slogan":"让每一寸坡地都长出柔嫩的青草"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"柔嫩的青草在春季什么时候最早返青？","acceptedAnswer":{"@type":"Answer","text":"多数地区在日平均气温稳定超过5摄氏度后开始返青，向阳坡地通常比背阴处提前七到十天。"}},
+        {"@type":"Question","name":"草坪出现板结该怎么办？","acceptedAnswer":{"@type":"Answer","text":"可在春季进行一次打孔透气，配合薄层覆沙与少量有机肥，让草根恢复吸收能力。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>柔嫩的青草 · 春日草坪与坡地草香体验站</span>
+    <span>更新于 2026 年 12 月 · 养护咨询 400-820-0618</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><i aria-hidden="true"></i>柔嫩的青草</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="打开导航菜单">
+      <span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">青草认知</a></li>
+      <li><a href="#varieties">草种图鉴</a></li>
+      <li><a href="#care">养护要点</a></li>
+      <li><a href="#workshop">草香工坊</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#contact">预约体验</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Grass &amp; Green</span>
+        <h1>柔嫩的青草，<br>让春天有了<em>可以触摸的质地</em></h1>
+        <p class="lead">一片柔嫩的青草，不只是草坪的颜色，它是返青的第一条线索，是清晨露水的承托，也是坡地与庭院之间最安静的分界。我们记录青草从萌芽到舒展的过程，整理草种、养护与手感经验，也邀请你亲手触摸、闻见、带走一片草香。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#care">查看春季养护要点</a>
+          <a class="btn ghost" href="#workshop">预约草香工坊</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>18 种</b><span>适合家庭庭院的草种</span></div>
+          <div class="stat"><b>7 天</b><span>春季返青观察周期</span></div>
+          <div class="stat"><b>1200+</b><span>位用户的草坪养护记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=70" alt="晨光下柔嫩的青草地上挂着露水，远处是缓坡与天空" loading="eager" width="1200" height="990">
+        <figcaption class="hero-badge">晨露未散 · 青草最柔嫩的时刻</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 青草认知 -->
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">认识一片草</span>
+        <h2>柔嫩的青草，是土地给出的早期信号</h2>
+        <p>当土壤温度开始回升，草根的吸水能力先于叶片恢复，紧接着是叶鞘里包裹的新叶一点点顶出。柔嫩的青草表面带着一层细致的蜡质，触感顺滑而不粘手，颜色介于黄绿与嫩绿之间，随着光照增强才逐渐转为沉稳的翠色。理解这一段变化，比盲目浇水施肥更重要。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=70" alt="刚长出的小草叶片在阳光下半透明，草尖分布均匀" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">萌芽期</span><span>2—3 周</span></div>
+            <h3>叶片舒展的节奏</h3>
+            <p>新叶每天可增长数毫米，晴天与阴天的差距相当明显。保持表土湿润但不积水，是柔嫩阶段最关键的一步。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=70" alt="庭院里修剪整齐的柔嫩青草坪，边缘用石砖收口" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">成坪期</span><span>4—8 周</span></div>
+            <h3>从铺满到密实</h3>
+            <p>草叶交错遮住地面时，杂草的空间被封住大半。此时少量多次的追肥，能让青草保持均匀的嫩绿色。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?auto=format&fit=crop&w=800&q=70" alt="坡地上的青草呈自然起伏，远处有低矮灌木" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">坡地</span><span>持续养护</span></div>
+            <h3>斜坡上的草更懂得抓紧土</h3>
+            <p>坡地草坪的水流速度快，土壤流失风险高。选择根系发达的草种，并在雨季前补播，是让柔嫩青草留住坡面的办法。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 草种图鉴 -->
+  <section id="varieties">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">草种图鉴</span>
+        <h2>不同场景下，柔嫩的青草各有选择</h2>
+        <p>比起单一品种铺满整片庭院，我们更建议按光照、踩踏强度和排水条件分区搭配。下面收录了几种常见草种的观感与习性，你可以按标签筛选，也可以直接搜索草种名称。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="草种标签筛选">
+        <button class="chip on" data-filter="all">全部草种</button>
+        <button class="chip" data-filter="sun">喜光</button>
+        <button class="chip" data-filter="shade">耐阴</button>
+        <button class="chip" data-filter="walk">耐踩踏</button>
+        <button class="chip" data-filter="slope">坡地适用</button>
+      </div>
+
+      <div class="grid-3" id="varietyGrid">
+        <article class="card" data-tags="sun walk">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1533460004989-cef01064af7e?auto=format&fit=crop&w=800&q=70" alt="细密的草地特写，草叶呈明亮的嫩绿色" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">喜光</span><span class="tag">耐踩踏</span></div>
+            <h3>细叶结缕草</h3>
+            <p>叶片柔软，踩上去有弹性，是庭院活动区常见的选择。喜充足光照，夏季需注意补水，避免草尖干枯。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="shade">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=70" alt="树荫下的青草，光线斑驳，草面颜色偏深绿" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">耐阴</span></div>
+            <h3>细羊茅</h3>
+            <p>在树荫与建筑背阴处仍能保持柔嫩的青草质感，生长速度不快，适合低维护的景观边角。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="sun slope">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=70" alt="倾斜的草坡，草叶顺着坡面生长，背景为蓝天" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">喜光</span><span class="tag">坡地适用</span></div>
+            <h3>矮生高羊茅</h3>
+            <p>根系扎得深，对坡地的水土保持有利。春季返青早，颜色匀整，但需要定期修剪以维持密度。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="shade walk">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=70" alt="湖畔草地，青草柔嫩平整，远处水面反射天光" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">耐阴</span><span class="tag">耐踩踏</span></div>
+            <h3>草地早熟禾</h3>
+            <p>质地细腻，颜色偏深绿。在半阴环境中仍能保持柔嫩，是庭院与步道交界处的稳妥搭配。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="sun slope walk">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="山间草坡上的青草，晨雾笼罩，草色浅嫩" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">喜光</span><span class="tag">坡地适用</span></div>
+            <h3>多年生黑麦草</h3>
+            <p>出苗快、覆盖迅速，常用于补播与坡地抢绿。叶片较宽，触感略粗，宜与细叶草种混播。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="sun">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="林间空地的青草，阳光穿过树叶在草面留下光斑" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <div class="meta"><span class="tag">喜光</span></div>
+            <h3>野牛草</h3>
+            <p>极其耐旱，维护需求低。颜色偏灰绿，柔嫩程度不及细叶草种，更适合大面积的坡地景观。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="searchbox">
+        <label for="grassSearch" class="sr" style="position:absolute;left:-9999px">搜索草种</label>
+        <input id="grassSearch" type="search" placeholder="搜索草种名称或标签，例如：耐阴、坡地、早熟禾" autocomplete="off">
+        <button class="btn" id="searchBtn" type="button">筛选草种</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示全部 6 种草种。</p>
+    </div>
+  </section>
+
+  <!-- 养护要点（含互动） -->
+  <section id="care" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">春季养护</span>
+        <h2>让柔嫩的青草稳稳过春的四个动作</h2>
+        <p>春季的风险不在缺水，而在忽冷忽热与排水不畅。下面四条经验来自走访庭院与坡地草坪后的整理，按顺序执行，通常能把返青期的不确定性降低不少。</p>
+      </div>
+      <div class="split">
+        <div class="txt">
+          <ul class="list-check">
+            <li><strong>先测土温，再谈浇水。</strong>地表五厘米处的温度比气温更能代表草根状态，土温不够时大量浇水反而容易烂根。</li>
+            <li><strong>低剪一次，清走枯层。</strong>春季第一次修剪放低两厘米，把压在青草上面的枯草层带走，新叶才透得过光。</li>
+            <li><strong>薄施肥，多次补。</strong>柔嫩阶段对养分敏感，单次浓度过高会让叶尖发黄。少量多次，配合雨前施用更省心。</li>
+            <li><strong>坡地先固土再补绿。</strong>坡面出现细小沟痕时先补覆土，再补播草籽，避免种子随水流失。</li>
+          </ul>
+          <div class="hero-cta">
+            <button class="btn" id="favBtn" type="button" aria-pressed="false">收藏这篇养护要点</button>
+            <button class="btn ghost" id="likeBtn" type="button" aria-pressed="false">点赞 <span id="likeCount">128</span></button>
+            <button class="btn ghost" id="copyBtn" type="button">复制本页链接</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1000&q=70" alt="园艺工具放在柔嫩的青草旁，准备进行春季第一次修剪" loading="lazy" width="1000" height="750">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 草香工坊 -->
+  <section id="workshop">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">草香工坊</span>
+        <h2>把柔嫩的青草，做成可以带走的气味</h2>
+        <p>我们定期开设手作体验，从辨认草种开始，到采摘、压制、装瓶，最终得到一支属于自己的青草香。体验过程不含任何添加剂，适合亲子与朋友同行，也适合想深入了解草坪质感的人。</p>
+      </div>
+      <div class="split reverse">
+        <div class="txt">
+          <h3>体验内容</h3>
+          <p>第一段是户外辨识，沿着庭院与坡地走一圈，认识不同草种的叶形与触感；第二段是草香提取，在指导下尝试水蒸气蒸馏与冷压两种方式；第三段是装瓶与标签书写，把这一天的手感和气味一起封存。</p>
+          <p>每场限 8 人，时长约 100 分钟。若遇雨天，户外环节改为室内草样观察，内容不减。</p>
+          <a class="btn" href="#contact">查看近期场次并预约</a>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1000&q=70" alt="玻璃瓶与压制的青草叶片摆在木桌上，旁边有手写标签" loading="lazy" width="1000" height="750">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于柔嫩青草的高频疑问</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">春季什么时候开始返青最合适？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">多数地区在日平均气温稳定超过 5 摄氏度后开始返青。向阳坡地通常比背阴处提前七到十天，判断时可以观察草心是否出现新叶尖。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">草坪出现板结，需要翻土吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">不必整片翻起。建议春季做一次打孔透气，再薄薄覆盖一层沙土与有机肥的混合料，让草根恢复吸收能力即可。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">柔嫩的青草需要每天浇水吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">不需要。判断标准是表土两厘米处是否干燥，干了再浇透。频繁浅浇会让根系停留在表层，反而更不耐旱。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">坡地草坪补播用什么草种？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">优先选择根系较深的矮生高羊茅或多年生黑麦草，可与细叶草种混播，兼顾覆盖速度与柔嫩手感。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 预约与反馈 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="feedback">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#e6ffe9">预约与交流</span>
+          <h2>留下联系方式，我们回访你的草坪</h2>
+          <p>片大小、光照条件、是否临坡，都会影响柔嫩青草的养护方案。填写下面的信息，我们会在两个工作日内给出针对性的建议，也欢迎反馈页面中的问题。</p>
+        </div>
+        <form id="contactForm" novalidate>
+          <label for="cName" style="font-size:.85rem">称呼</label>
+          <input id="cName" name="name" type="text" placeholder="请输入您的称呼" required>
+          <label for="cPhone" style="font-size:.85rem">联系电话</label>
+          <input id="cPhone" name="phone" type="tel" placeholder="用于回访的号码" required>
+          <label for="cTopic" style="font-size:.85rem">想咨询的内容</label>
+          <select id="cTopic" name="topic">
+            <option>春季返青与养护</option>
+            <option>草种选择与混播</option>
+            <option>坡地草坪固土</option>
+            <option>草香工坊预约</option>
+            <option>页面问题反馈</option>
+          </select>
+          <button class="btn" type="submit">提交预约</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff"><i aria-hidden="true"></i>柔嫩的青草</a>
+        <p style="color:#b9d8c6;margin-top:.8rem">专注记录柔嫩的青草在庭院、坡地与城市绿地上的生长细节，分享草种选择、春季养护与草香体验。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">青草认知</a></li>
+          <li><a href="#varieties">草种图鉴</a></li>
+          <li><a href="#care">养护要点</a></li>
+          <li><a href="#workshop">草香工坊</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>电话：400-820-0618</li>
+          <li>邮箱：hello@qingcao.example.com</li>
+          <li><button class="chip" id="reportBtn" type="button" style="background:transparent;color:#defff0;border-color:rgba(255,255,255,.35)">报告页面问题</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 柔嫩的青草 · 保留所有权利</span>
+      <span>本站内容为柔嫩的青草主题展示，适用于庭院与坡地草坪交流</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close-x" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">问题反馈</h3>
+    <p id="modalText">您的反馈已收到，我们会在两个工作日内进行核实并回复。</p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 */
+  var chips = document.querySelectorAll('.filters .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#varietyGrid .card'));
+  var resultNote = document.getElementById('resultNote');
+  var searchInput = document.getElementById('grassSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '');
+      var text = card.textContent.toLowerCase();
+      var okTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var okKw = !kw || text.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(shown === 0){
+      resultNote.textContent = '没有找到匹配的草种，换个关键词或标签试试。';
+    } else {
+      resultNote.textContent = '当前显示 ' + shown + ' 种草种。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已完成筛选：' + (searchInput.value.trim() || '全部草种'));
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.classList.toggle('liked', liked);
+    showToast(liked ? '感谢点赞，已记录你的偏好' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '已收藏 · 点击取消' : '收藏这篇养护要点';
+    favBtn.classList.toggle('ghost', faved);
+    showToast(faved ? '已收藏这篇养护要点' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 表单 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var phone = document.getElementById('cPhone').value.trim();
+    if(!name || !phone){
+      showToast('请填写称呼与联系电话');
+      return;
+    }
+    showToast('预约已提交，' + name + '，我们会尽快联系你');
+    form.reset();
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalText').textContent = text;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('问题反馈', '感谢你指出页面中的问题。请描述出现的位置与现象，我们会在两个工作日内核实并修正。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
